@@ -1,0 +1,14 @@
+@import "~/.cache/wal/colors-rofi-dark.rasi"
+@import "~/mango-dots/config/rofi/popup.rasi"
+configuration {
+    font: "JetBrainsMono Nerd Font 16";
+}
+
+window {
+    width: 700px;
+    height: 500px;
+}
+
+mainbox {
+  children: [listview];
+}

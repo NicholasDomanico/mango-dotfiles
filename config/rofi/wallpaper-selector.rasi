@@ -1,12 +1,8 @@
 @import "~/.cache/wal/colors-rofi-dark.rasi"
+@import "~/mango-dots/config/rofi/popup.rasi"
 configuration {
     modes: "filebrowser";
     font: "JetBrainsMono Nerd Font 10";
-    location: 2;
-    show-icons: true;
-    case-smart: true;
-    matching: "fuzzy";
-    click-to-exit: true;
     filebrowser {
         directory: "~/Pictures/wallpapers/";
         sorting-method: "name";
@@ -17,8 +13,6 @@ configuration {
 window {
     width: 700px;
     height: 300px;
-    border: 2;
-    border-color: @selected-active-background;
 }
 
 listview {

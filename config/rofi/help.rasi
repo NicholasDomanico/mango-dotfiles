@@ -1,19 +1,11 @@
 @import "~/.cache/wal/colors-rofi-dark.rasi"
+@import "~/mango-dots/config/rofi/popup.rasi"
 configuration {
-    modes: "drun,filebrowser";
-    font: "JetBrainsMono Nerd Font 12";
-    location: 0;
-    show-icons: true;
-    case-smart: true;
-    matching: "fuzzy";
-    click-to-exit: true;
 }
 
 window {
     width: 700px;
     height: 500px;
-    border: 2;
-    border-color: @selected-active-background;
 }
 
 mainbox {
