@@ -52,6 +52,13 @@ compinit
 
 alias \
     up="sudo pacman -Syu --noconfirm" \
+    s="git status -s" \
+    gs="git status" \
+    l="git log --oneline" \
+    gl="git log --stat" \
+
+    gd="git diff" \
+
 
 
 function y() {
