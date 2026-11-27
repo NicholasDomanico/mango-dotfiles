@@ -1,0 +1,88 @@
+@import "~/.cache/wal/colors-rofi-dark"
+
+configuration {
+    modi: "drun,window,Neovim:~/mango-dots/scripts/vim_recents.sh";
+    font: "JetBrainsMono Nerd Font 11";
+    location: 0;
+    show-icons: true;
+    icon-theme: "ePapirus-Dark";
+    case-sensitive: false; 
+    display-drun: "Applications";
+    display-window: "Windows";
+    display-ssh: "SSH";
+    display-filebrowser: "Files";	
+	window-format: "{w}{c} - {t}";
+
+}
+
+
+filebrowser {
+        directory: "~";
+        sorting-method: "name";
+  }
+
+window { 
+	width: 45%;
+    border: 2;
+    border-color: @selected-active-background;
+    border-radius: 0px;
+	orientation: vertical;
+}
+
+scrollbar {
+    handle-width:                2px ;
+    border-radius:               0px;
+}
+
+mainbox {
+	children: [mode-switcher, inputbar, listview];
+
+
+}
+mode-switcher{
+    enabled:                     true;
+    spacing:                     10px;
+    margin:                      0px;
+    padding:                     0px;
+    border:                      0px solid;
+    border-radius:               0px;
+}
+
+inputbar {
+    children: [entry];
+}
+
+entry {
+	placeholder: ">";
+}
+
+listview {
+	columns: 2;
+	lines: 9;
+	padding: 8 0;
+	fixed-height: true;
+	fixed-columns: false;
+	fixed-lines: false;
+	border: 0 10 6 10;
+    dynamic: true;
+
+}
+
+element {
+    border-radius: 0px;
+    margin: 2px;  
+    padding: 2px;
+    orientation: horizontal;
+	children: [ element-icon, element-text ];
+	spacing: 5px;
+
+}
+
+element-icon {
+	size: 1.3em;
+}
+
+element-text {
+    vertical-align: 0.5;
+    lines: 2;
+}
